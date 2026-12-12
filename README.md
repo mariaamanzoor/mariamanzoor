@@ -1,23 +1,51 @@
-# Maria Manzoor — Portfolio
+Maria Manzoor — Personal Portfolio
 
-Static portfolio site (HTML/CSS/JS, no build step). Profile card + tabbed layout, dark/gold theme with light mode, Ctrl/⌘+K command palette, project filters and detail dialogs.
+Welcome to my personal portfolio repository. This website showcases my professional profile, academic background, skills, projects, certifications and achievements.
 
-## Run locally / in Codespaces
-    npm start        # serves on http://localhost:3000
-    # or: python3 -m http.server 3000
+🌐 Live Website: https://mariamanzoor.com/
 
-## Publish (GitHub Pages)
-    git add -A
-    git commit -m "New portfolio design"
-    git push origin main
-Then in GitHub: Settings > Pages > Source: GitHub Actions. The workflow in `.github/workflows/deploy.yml` deploys on every push.
+✨ Portfolio Features
 
-## Edit content
-Everything lives in `index.html`. Styles: `css/style.css`. Behaviour: `js/main.js`. Photo and CV: `assets/`.
+Professional Profile: Academic background, professional experience and personal introduction.
 
-## Certificates
-Images live in `assets/certificates/`. To add one: copy the image there, then duplicate a `<li class="cert">` block in the Certificates section of `index.html` (set `data-c`, `data-full`, the image path, title, issuer and date).
+Projects Showcase: Selected projects and professional work.
 
-## Contact form
-The form sends through FormSubmit (formsubmit.co) to mariamanzoordc@gmail.com, with no server needed.
-First-time setup: after the site is live, send one test message from the form. FormSubmit emails you an activation link; click it once. After that every message arrives in your inbox. If the quick send fails, the form automatically retries with a normal form post to FormSubmit.
+Certifications: Professional certificates and achievements.
+
+Responsive Design: Optimised for desktop, tablet and mobile devices.
+
+Dark & Light Modes: Two visual themes for an enhanced browsing experience.
+
+Interactive Navigation: Tabbed sections and a command palette for quick navigation.
+
+Contact Form: A convenient way to get in touch.
+
+🛠️ Technologies
+
+HTML5
+
+CSS3
+
+JavaScript
+
+GitHub Pages
+
+FormSubmit
+
+👀 Preview
+
+The portfolio is publicly accessible online. Visitors are welcome to explore its content and features through the live website.
+
+Visit: mariamanzoor.com
+
+📩 Contact
+
+For professional enquiries, collaborations, research opportunities or other questions, please use the contact form available on the portfolio website.
+
+Email: mariamanzoordc@gmail.com
+
+Maria Manzoor
+
+Personal Portfolio | Academic Profile | Projects & Research
+
+🌐 https://mariamanzoor.com/
