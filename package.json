@@ -1,9 +1,0 @@
-{
-  "name": "maria-manzoor-portfolio",
-  "version": "2.0.0",
-  "description": "Personal portfolio website for Maria Manzoor",
-  "private": true,
-  "scripts": {
-    "start": "python3 -m http.server 3000"
-  }
-}
